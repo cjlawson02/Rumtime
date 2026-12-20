@@ -24,7 +24,7 @@
     "lucide-react": "^1.84.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwind-merge": "^3.7.1",
+    "tailwind-merge": "^3.7.2",
     "wouter": "^3.13.0",
     "zod": "^4.6.7"
   },
@@ -41,8 +41,8 @@
     "@vitest/browser-playwright": "^5.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "msw": "^3.0.8",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "playwright": "^1.65.1",
     "shadcn": "^4.23.1",
     "tailwindcss": "^4.3.5",
@@ -53,7 +53,7 @@
     "vitest": "^5.1.2"
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "msw": {
     "workerDirectory": [
